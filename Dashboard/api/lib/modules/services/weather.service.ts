@@ -28,7 +28,7 @@ export class WeatherService {
         const url = new URL('https://api.openweathermap.org/data/2.5/forecast');
         url.searchParams.set('q', city);
         url.searchParams.set('appid', config.openWeatherKey);
-        url.searchParams.set('unit', units);
+        url.searchParams.set('units', units);
         url.searchParams.set('lang', lang);
 
         const res = await fetch(url.toString());
