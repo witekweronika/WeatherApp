@@ -14,7 +14,7 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "noEmit": true,
-    "types": ["vite/client"]          // 👈 DODANE
+    "types": ["vite/client"]
   },
-  "include": ["src"]
+  "include": ["src", "tests"]
 }
