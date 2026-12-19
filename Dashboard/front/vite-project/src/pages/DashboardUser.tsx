@@ -6,7 +6,6 @@
 
 import React, { useEffect, useMemo, useState } from "react";  // Import React + hooków do stanu, efektów i memoizacji.
 import CitySearch from "../components/CitySearch";            // Import komponentu formularza wyszukiwania miasta.
-import WeatherCard from "../components/WeatherCard";          // Import komponentu karty pogodowej (w tym pliku nieużywany).
 
 import {                                                     // Import funkcji API i typów do pobierania danych pogodowych.
   getUserWeather,                                            // Funkcja pobierająca aktualną pogodę dla zalogowanego użytkownika.
@@ -264,8 +263,8 @@ const DashboardUser: React.FC = () => {                      // Definicja kompon
                       <XAxis dataKey="time" tick={{ fontSize: 12 }} />      {/* Oś X oparta o pole time. */}
                       <YAxis tickFormatter={(v) => `${v}°`} width={40} tick={{ fontSize: 12 }} /> {/* Oś Y z formatowaniem stopni. */}
                       <Tooltip
-                          formatter={(value: any) => [`${value} °C`, "Temp"]} // Format wartości w tooltipie.
-                          labelFormatter={(label) => `Godzina: ${label}`}    // Format etykiety tooltipa.
+                          formatter={(value) => [`${value} °C`, "Temp"]}
+                          labelFormatter={(label) => `Godzina: ${label}`}
                       />
                       <Line
                           type="monotone"                                   // Sposób interpolacji linii.
