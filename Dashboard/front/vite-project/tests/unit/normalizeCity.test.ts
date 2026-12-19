@@ -1,6 +1,6 @@
 
 import { describe, it, expect } from "vitest";
-import { normalizeCity } from "./normalizeCity";
+import { normalizeCity } from "../../src/utils/normalizeCity";
 
 describe("normalizeCity", () => {
 

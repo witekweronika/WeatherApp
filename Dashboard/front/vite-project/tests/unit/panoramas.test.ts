@@ -1,7 +1,7 @@
 
 import { describe, it, expect } from "vitest";
-import { getPanorama } from "./panoramas";
-import { normalizeCity } from "../utils/normalizeCity";
+import { getPanorama } from "../../src/config/panoramas";
+import { normalizeCity } from "../../src/utils/normalizeCity";
 
 describe("getPanorama", () => {
 
