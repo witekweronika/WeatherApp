@@ -2,7 +2,8 @@
 module.exports = {
     testEnvironment: "node",
     testMatch: [
-        "<rootDir>/tests/unit/**/*.test.ts"
+        "<rootDir>/tests/unit/**/*.test.ts",
+        "<rootDir>/tests/integration/**/*.test.ts"
     ],
     setupFiles: [
         "<rootDir>/tests/setup-env.cjs"
